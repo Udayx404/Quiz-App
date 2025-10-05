@@ -1,0 +1,107 @@
+.container{
+    width: 640px;
+    margin: auto;
+    margin-top: 10px;
+    background: white;
+    color: #262626;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 40px 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.container h1{
+    font-size: 50px;
+}
+
+.container hr{
+    height: 2px;
+    border: none;
+    background: #707070;
+}
+
+.container h2{
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.container ol li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    font-weight: bold;
+    padding-left: 15px;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 65px;
+    background: linear-gradient(#645c79, #0acaca);
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+    border: 2px solid black;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.container button:hover{
+    background: linear-gradient(#867ba1, #10d0d0);
+}
+
+.container .index{
+    margin: auto;
+    font-size: 18px;
+}
+
+.container .correct{
+    border: 2px solid #023628;
+    background: #7cd7b3;
+}
+
+.container .wrong{
+    border: 2px solid #560404;
+    background: #ef8585;
+}
+
+#score-msg{
+    color: rgb(16, 15, 15);
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+@keyframes fadeInSlide{
+    0%{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInSlide 0.7s ease;
+}
+
+.container ol li {
+    transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.container ol li:hover {
+    transform: scale(1.03);
+}
+
+.container button:active {
+    transform: scale(0.95);
+    transition: transform 0.5s;
+}
